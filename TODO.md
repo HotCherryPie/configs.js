@@ -9,7 +9,9 @@
 
 #### Migrate to `v7`
 
-- [`typescript-eslint`](https://github.com/typescript-eslint/typescript-eslint/pull/13393)
+- [Announcing TypeScript 7.1](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1)
+
+* [`typescript-eslint`](https://github.com/typescript-eslint/typescript-eslint/pull/13393)
   - [Use TS 7 (`tsgo` / `typescript-go`) for type information](https://github.com/typescript-eslint/typescript-eslint/issues/10940)
 
 ##### Content Mappers
